@@ -1,0 +1,54 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Spring Boot
+*.log
+logs/
+spring.log
+
+# Java
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Environment
+.env
+.env.local
+*.properties.local
+
+# H2 database files (if file mode used)
+*.db
+*.mv.db
+*.trace.db
+
+# Target
+target/
